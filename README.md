@@ -4,12 +4,19 @@
 
 <h1 align="center">Yogganstick</h1>
 
-<p align="center">Turn photos, GIFs, videos — or a link from X — into WhatsApp stickers.</p>
+<p align="center"><b>See it. Crop it. Stick it.</b></p>
+
+<p align="center">Turn photos, GIFs, videos, or a link from X into WhatsApp stickers.</p>
 
 <p align="center">
   <a href="https://github.com/SergioJuniorCE/yogganstick/actions/workflows/android-apk.yml">
     <img src="https://github.com/SergioJuniorCE/yogganstick/actions/workflows/android-apk.yml/badge.svg" alt="Android APK">
   </a>
+  <a href="https://github.com/SergioJuniorCE/yogganstick/releases/tag/nightly">
+    <img src="https://img.shields.io/badge/download-APK-25D366?logo=android&logoColor=white" alt="Download the APK">
+  </a>
+  <img src="https://img.shields.io/badge/Android-9%2B-17191d" alt="Android 9 or newer">
+  <img src="https://img.shields.io/badge/media-processed%20on%20device-17191d" alt="Media is processed on the device">
 </p>
 
 <p align="center">
@@ -27,6 +34,14 @@
 Yogganstick is a local-first Android sticker maker. Crop anything to a 512×512
 sticker, add an optional white sticker outline, keep GIFs and videos animated,
 and publish packs directly to WhatsApp.
+
+## Get it
+
+1. On your phone, download [`yogganstick-nightly.apk`](https://github.com/SergioJuniorCE/yogganstick/releases/download/nightly/yogganstick-nightly.apk).
+2. Open it and allow the install when Android asks.
+3. Make a pack, then tap **Add to WhatsApp**.
+
+You need Android 9 or newer, and WhatsApp.
 
 ## Features
 
